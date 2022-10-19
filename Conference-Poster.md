@@ -1,1 +1,1 @@
-Poster
+This is a poster made by our group, which outlines the content：https://docs.google.com/document/d/1Dm50ivhn4Utp6JTEmkh3C1PWFicClE7a9U-OyVuypWE/edit?usp=sharing
