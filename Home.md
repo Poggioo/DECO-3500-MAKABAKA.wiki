@@ -22,7 +22,8 @@ Our aim is to get a timely response to students' questions, to turn on the camer
 Through literature Review and user Research, we get theory basic and target. For details, please see documentation https://docs.google.com/document/d/1qdD_lNG7CtRKakjFQ7bXRO-TnJ4NF4RUoO258f0YRSE/edit?usp=sharing
 
 
-• Contributer:
+• Contributer: Yueqing Xiao, Jiawei Wang, Xiangyu Ren, Shaoqing Wang
+
 Domain research (academic paper): Yueqing Xiao, Jiawei Wang, Xiangyu Ren, Shaoqing Wang
 
 User research (questionnaire, survey, interview):
@@ -48,3 +49,5 @@ Final demonstration:
 Poster: Jiawei Wang
 Presentation: Jiawei wang
 Kickstarter video: Shaoqing Wang, Jiawei Wang, Yueqing Xiao
+
+documentation: Yueqing Xiao, Jiawei Wang, Xiangyu Ren, Shaoqing Wang
