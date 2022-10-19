@@ -1,1 +1,1 @@
-Through literature Review and user Research, we get theory basic and target. For details, please see documentation https://docs.google.com/document/d/1qdD_lNG7CtRKakjFQ7bXRO-TnJ4NF4RUoO258f0YRSE/edit?usp=sharing
+Through literature Review and user Research, we get theory basic and target. For details, please see research part in documentation https://docs.google.com/document/d/1qdD_lNG7CtRKakjFQ7bXRO-TnJ4NF4RUoO258f0YRSE/edit?usp=sharing
