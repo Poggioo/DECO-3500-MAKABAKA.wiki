@@ -24,19 +24,26 @@ Through literature Review and user Research, we get theory basic and target. For
 
 • Contributer:
 Domain research (academic paper): Yueqing Xiao, Jiawei Wang, Xiangyu Ren, Shaoqing Wang
+
 User research (questionnaire, survey, interview):
 Question design: Shaoqing Wang, Yueqing Xiao
+
 Interview: Yueqing Xiao, Shaoqing Wang, Jiawei Wang, Xiangyu Ren
+
 Prototype development:
 Mockup: Jiawei Wang
+
 User evaluation: Yueqing Xiao
+
 First iteration:
 Streaming function prototype: Xiangyu Ren
 Camera function prototype (Student Interface): Shaoqing Wang
+
 Second iteration: 
 Chat function (Student Interface): Yueqing Xiao
 Chat function (Teacher Interface): Yueqing Xiao
 Camera function (Teacher Interface): Shaoqing Wang, Yueqing Xiao
+
 Final demonstration: 
 Poster: Jiawei Wang
 Presentation: Jiawei wang
