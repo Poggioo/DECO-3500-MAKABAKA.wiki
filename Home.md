@@ -22,5 +22,22 @@ Our aim is to get a timely response to students' questions, to turn on the camer
 Through literature Review and user Research, we get theory basic and target. For details, please see documentation https://docs.google.com/document/d/1qdD_lNG7CtRKakjFQ7bXRO-TnJ4NF4RUoO258f0YRSE/edit?usp=sharing
 
 
-• Include a list of who did what in the project
-Yueqing Xiao; Jiawei Wang; Shaoqing Wang; Xiangyu Ren.
+• Contributer:
+Domain research (academic paper): Yueqing Xiao, Jiawei Wang, Xiangyu Ren, Shaoqing Wang
+User research (questionnaire, survey, interview):
+Question design: Shaoqing Wang, Yueqing Xiao
+Interview: Yueqing Xiao, Shaoqing Wang, Jiawei Wang, Xiangyu Ren
+Prototype development:
+Mockup: Jiawei Wang
+User evaluation: Yueqing Xiao
+First iteration:
+Streaming function prototype: Xiangyu Ren
+Camera function prototype (Student Interface): Shaoqing Wang
+Second iteration: 
+Chat function (Student Interface): Yueqing Xiao
+Chat function (Teacher Interface): Yueqing Xiao
+Camera function (Teacher Interface): Shaoqing Wang, Yueqing Xiao
+Final demonstration: 
+Poster: Jiawei Wang
+Presentation: Jiawei wang
+Kickstarter video: Shaoqing Wang, Jiawei Wang, Yueqing Xiao
