@@ -3,8 +3,11 @@ Welcome to the DECO-3500-MAKABAKA wiki!
 In wiki, there are all the other documents in team MAKABAKA, with link to Google Docs. Click pages on the right to see.
 
 
-Conference poster & Promotional Material: 
+Conference poster: 
 https://docs.google.com/document/d/1Dm50ivhn4Utp6JTEmkh3C1PWFicClE7a9U-OyVuypWE/edit?usp=sharing
+
+Kickstart video:
+https://drive.google.com/file/d/1V80OOwxKC_w4Rv24UdQRZxkPqzZvVI88/view?usp=sharing
 
 
 • Link to the prototype:
