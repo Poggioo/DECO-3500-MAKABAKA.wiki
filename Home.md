@@ -4,7 +4,7 @@ In wiki, there are all the other documents in team MAKABAKA, with link to Google
 
 
 Conference poster & Promotional Material: 
-link to this up front so we see it first;
+https://docs.google.com/document/d/1Dm50ivhn4Utp6JTEmkh3C1PWFicClE7a9U-OyVuypWE/edit?usp=sharing
 
 
 • Link to the prototype:
